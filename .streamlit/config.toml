@@ -1,0 +1,18 @@
+[theme.light]
+primaryColor = "#0f766e"
+backgroundColor = "#f1f5f9"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#102d40"
+borderColor = "#e2e8f0"
+dataframeHeaderBackgroundColor = "#e4f7f3"
+
+[theme.dark]
+primaryColor = "#5eead4"
+backgroundColor = "#091d2a"
+secondaryBackgroundColor = "#112c3d"
+textColor = "#edf7fc"
+borderColor = "#284655"
+dataframeHeaderBackgroundColor = "#144442"
+
+[client]
+showErrorDetails = "none"

@@ -1,0 +1,13 @@
+{
+    "total_cleaned": 96146,
+    "duplicates_removed": 3854,
+    "total_original": 100000,
+    "features": 8,
+    "class_distribution": {
+        "0": 87664,
+        "1": 8482
+    },
+    "train": 61532,
+    "validation": 15384,
+    "test": 19230
+}

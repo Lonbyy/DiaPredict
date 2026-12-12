@@ -1,0 +1,195 @@
+@font-face {
+  font-family: Jakarta;
+  src: url(data:font/woff2;base64,__FONT__) format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+.stApp {
+  --surface: #fff;
+  --line: #e2e8f0;
+  --accent: #0f766e;
+  --active: #e4f7f3;
+  --muted: #52657a;
+}
+.stApp:has(.dp-dark) {
+  --surface: #112c3d;
+  --line: #284655;
+  --accent: #5eead4;
+  --active: #144442;
+  --muted: #b2c6d5;
+}
+.stApp, .stApp :is(p,h1,h2,h3,h4,input,button,label,[data-baseweb="select"],[data-testid="stMetricValue"]) {
+  font-family: Jakarta, sans-serif;
+}
+.stApp :is(h1,h2,h3) { letter-spacing: -.04em; font-weight: 750; line-height: 1.28; }
+.stApp h2 { font-size: clamp(23px,3vw,30px); }
+.stApp h3 { font-size: 20px; padding-bottom: 0; }
+.stApp :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.stMainBlockContainer { max-width: 1400px; padding: 4rem clamp(18px,3vw,46px) 4rem; }
+.stElementContainer:has(.dp-light,.dp-dark) { display: none; }
+.stSidebar { border-right: 1px solid var(--line); }
+.stSidebar .stSidebarUserContent { padding: 0 18px 20px; }
+.dp-brand { display: flex; align-items: center; gap: 12px; font-size: 21px; font-weight: 800; letter-spacing: -.04em; }
+.dp-brand small { font-size: 11px; color: var(--accent); }
+.dp-brand span { display: block; font-size: 12px; font-weight: 500; color: var(--muted); letter-spacing: normal; }
+.dp-label, .dp-hero b { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; font-weight: 750; }
+.dp-label { margin: 28px 12px 0; color: var(--muted); }
+.stSidebar [role="radiogroup"] { gap: 4px; }
+.stSidebar [role="radiogroup"] label {
+  width: 100%; margin: 0; padding: 10px 12px; min-height: 44px;
+  border-radius: 11px; color: var(--muted); gap: 10px;
+}
+.stSidebar [role="radiogroup"] label > div:first-child { position: absolute; opacity: 0; }
+.stSidebar [role="radiogroup"] label::before {
+  content: ""; flex: 0 0 19px; height: 19px; background: currentColor; mask: var(--icon) center/contain no-repeat;
+}
+.stSidebar [role="radiogroup"] label p { font-size: 14px; font-weight: 600; color: inherit; }
+.stSidebar [role="radiogroup"] label:is(:hover,:has(:checked)) { background: var(--active); color: var(--accent); }
+.stSidebar [role="radiogroup"] label:has(:checked) { box-shadow: inset 3px 0 var(--accent); }
+.stSidebar [role="radiogroup"] label:has(:focus-visible) { outline: 2px solid var(--accent); }
+.dp-hero {
+  display: flex; align-items: center; justify-content: space-between; overflow: hidden;
+  background: linear-gradient(112deg,#10384c,#095b62 63%,#10877c);
+  border-radius: 16px; padding: 0 3.5%; color: white;
+}
+.dp-hero > div { padding: 28px 0; }
+.dp-hero b { color: #99f6e4; }
+.dp-hero img { width: 37%; max-height: 235px; }
+.stApp .dp-hero h1 { color: white; font-size: clamp(25px,3vw,38px); padding: 10px 0 14px; max-width: 21ch; }
+.stApp .dp-hero p { margin: 0; font-size: 14px; line-height: 1.7; color: #e4f7f3; }
+.stMain :is(.stMetric,.stForm,.stExpander,.stDataFrame,.stVegaLiteChart,.stFileUploaderDropzone) {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 3px 8px #102d4005;
+}
+.stMain :is(.stForm,.stVegaLiteChart) { padding: clamp(14px,2vw,24px); }
+.stMain .stMetric { padding: 18px; height: 100%; min-width: 0; }
+.stMetric [data-testid="stMetricLabel"] p { font-weight: 600; color: var(--muted); }
+.stMetric [data-testid="stMetricValue"] { color: var(--accent); font-size: clamp(21px,2vw,30px); font-weight: 750; letter-spacing: -.035em; }
+.stMetric [data-testid="stMetricValue"] > div { white-space: normal; overflow-wrap: anywhere; }
+.stMain .stHorizontalBlock:has(> .stColumn .stMetric) {
+  display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px;
+}
+.stMain .stHorizontalBlock:has(> .stColumn:nth-child(4) .stMetric) { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.stMain .stHorizontalBlock:has(.stMetric) > .stColumn { width: 100%; min-width: 0; }
+.stMain :is(.stButton,.stDownloadButton,.stFormSubmitButton) button {
+  border-radius: 11px; min-height: 44px; padding-inline: 20px;
+}
+.stMain button p, .stMain label p { font-weight: 600; }
+.stMain :is([data-baseweb="select"] > div,[data-baseweb="input"]) { border-radius: 10px; }
+.stMain .stFileUploaderDropzone { border: 2px dashed var(--accent); }
+.stMain .stAlert [role="alert"] { border-radius: 12px; }
+.stMain .stAlert [role="alert"] p { font-size: 14px; }
+@media (max-width: 1080px) {
+  .stMain .stHorizontalBlock:has(> .stColumn:nth-child(4) .stMetric) { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 650px) {
+  .dp-hero { padding: 0 20px; }
+  .dp-hero img { display: none; }
+  .stMain .stMetric { padding: 13px; }
+  .stMain .stHorizontalBlock:has(> .stColumn .stMetric) { grid-template-columns: 1fr; gap: 10px; }
+  .stMain .stHorizontalBlock:has(> .stColumn:nth-child(4) .stMetric) { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .stMetric [data-testid="stMetricLabel"] p { font-size: 12px; }
+  .stMain :is(.stButton,.stDownloadButton,.stFormSubmitButton) button { width: 100%; }
+}
+
+/* Streamlit 1.68 wraps each radio label in a separate flex item. */
+.stSidebar [role="radiogroup"] > div { width: 100%; }
+.stSidebar [role="radiogroup"] label { display: flex; align-items: center; }
+.stSidebar [role="radiogroup"] label > span + div > div:first-child { display: none; }
+.stSidebar [role="radiogroup"] label::before { display: block; width: 19px; }
+.stMain .stAlertContainer:has([data-testid="stAlertContentInfo"]) {
+  background: var(--active); color: var(--accent); border-radius: 12px; padding: 12px 16px;
+}
+.stMain [data-testid="stAlertContentInfo"] p { color: inherit; font-size: 14px; }
+.stMain h3 { padding-bottom: 8px; }
+.stApp .stAppDeployButton { display: none; }
+
+/* Feature vs Target: keep each pair on the same scale and row. */
+.stMain .st-key-target_counts .stHorizontalBlock:has(> .stColumn .stMetric) {
+  grid-template-columns: repeat(2,minmax(0,1fr));
+}
+.ft-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,355px),1fr)); gap: 16px; }
+@media (min-width: 1100px) {
+  .ft-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+.ft, .ft-grid section {
+  min-width: 0; background: var(--surface); border: 1px solid var(--line);
+  border-radius: 16px; overflow: hidden; font-size: 14px; font-variant-numeric: tabular-nums;
+}
+.ft-grid section { padding: 18px; }
+.ft-grid small { float: right; color: var(--muted); }
+.ft table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: inherit; }
+.ft caption { caption-side: top; text-align: left; padding: 16px; font-weight: 750; color: inherit; }
+.ft :is(th,td) {
+  padding: 10px 14px; border: 0; border-bottom: 1px solid var(--line);
+  text-align: right; overflow-wrap: anywhere; vertical-align: middle;
+}
+.ft th:first-child, .ft tbody th { text-align: left; }
+.ft tbody th { font-weight: 500; color: var(--muted); }
+.ft thead th { background: var(--active); color: var(--accent); font-weight: 700; }
+.ft th[scope="rowgroup"] { font-weight: 700; color: inherit; }
+.ft tbody tr:hover { background: var(--active); }
+.ft-c0 { --fill: #6489ae; }
+.ft-c1 { --fill: #0d9488; }
+.stApp:has(.dp-dark) .ft-c1 { --fill: #2dd4bf; }
+.ft-legend { display: flex; gap: 20px; margin-bottom: 12px; font-size: 13px; }
+.ft-legend span::before {
+  content: ""; display: inline-block; width: 11px; height: 11px;
+  background: var(--fill); border-radius: 3px; margin-right: 6px;
+}
+.ft-bar { display: grid; grid-template-columns: 6em 1fr 4em; align-items: center; gap: 8px; margin-top: 12px; font-size: 13px; }
+.ft-bar strong { text-align: right; }
+.ft-grid progress {
+  display: block; appearance: none; background: var(--line); border: 0; border-radius: 6px;
+  width: 100%; min-width: 0; height: 10px; overflow: hidden; color: var(--fill);
+}
+.ft-grid td progress { margin-top: 5px; height: 7px; }
+.ft-grid progress::-webkit-progress-bar { background: var(--line); }
+.ft-grid progress::-webkit-progress-value { background: var(--fill); border-radius: 6px; }
+.ft-grid progress::-moz-progress-bar { background: var(--fill); }
+@media (max-width: 850px) {
+  .ft { font-size: 12px; }
+  .ft :is(th,td) { padding: 9px 4px; }
+  .ft-grid section { padding: 12px; }
+}
+
+/* Pemantauan Model: retain native sidebar resizing and mobile collapse. */
+.stApp:has(.st-key-monitor_intro) .stSidebar [role="radiogroup"] { width: 100%; }
+.stApp:has(.st-key-monitor_intro) .stSidebar [data-testid="stRadio"] { width: 100%; }
+.stMain .st-key-monitor_intro h2 { padding: 0; }
+.stMain .st-key-monitor_intro [data-testid="stCaptionContainer"] { margin: 4px 0 0; }
+.stMain .st-key-monitor_intro [data-testid="stMetricValue"] { font-size: clamp(18px,1.55vw,24px); }
+.stMain:has(.st-key-monitor_intro) h3 { padding: 10px 0 12px; }
+.stMain:has(.st-key-monitor_intro) h4 { padding: 6px 0 10px; font-size: 17px; }
+.dp-empty {
+  display: flex; gap: 18px; align-items: flex-start; margin-bottom: 14px;
+  padding: clamp(18px,2.4vw,32px); border: 1px solid var(--line);
+  border-radius: 16px; background: var(--surface);
+}
+.dp-pulse {
+  flex: none; display: grid; place-items: center; width: 46px; height: 46px;
+  border-radius: 14px; background: var(--active);
+}
+.dp-pulse::before {
+  content: ""; width: 25px; height: 25px; background: var(--accent);
+  mask: var(--icon) center/contain no-repeat;
+}
+.stMain .dp-empty p { color: var(--muted); font-size: 14px; line-height: 1.7; margin: 8px 0 0; max-width: 84ch; }
+.stMain .dp-empty b { color: var(--accent); }
+@media (min-width: 769px) and (max-width: 1100px) {
+  .stApp:has(.st-key-monitor_intro) .stSidebar[aria-expanded="true"] { max-width: 270px; }
+}
+@media (max-width: 650px) {
+  .dp-empty { flex-direction: column; gap: 12px; }
+  .stMain .st-key-monitor_intro .stMetric { min-height: 96px; }
+}
+.stMain:has(.st-key-monitor_intro) .stMetric {
+  border-top: 3px solid var(--accent); padding: clamp(13px,1.25vw,20px);
+}
+.stMain:has(.st-key-monitor_intro) .stAlertContainer:has([data-testid="stAlertContentWarning"]) {
+  border-inline-start: 4px solid #d97706; border-radius: 12px; padding: 14px 18px;
+}
+.stMain:has(.st-key-monitor_intro) .stAlertContainer p { font-size: 14px; line-height: 1.65; }
+.stMain .st-key-monitor_intro [data-testid="stCaptionContainer"] p { margin-bottom: 0; }
+@media (min-width: 1101px) and (max-width: 1366px) {
+  .stApp:has(.st-key-monitor_intro) .stSidebar[aria-expanded="true"] { max-width: 284px; }
+}

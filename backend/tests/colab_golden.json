@@ -1,0 +1,93 @@
+{
+  "sha256": "9da629f6d243f40edc6ea6a8eb6fcdbcb297133f99a764ae3be4e226a1711813",
+  "threshold": 0.55,
+  "model_version": "1.0.0",
+  "python": "3.13.18",
+  "sklearn": "1.6.1",
+  "cases": [
+    {
+      "input": {
+        "gender": "Female",
+        "age": 42,
+        "hypertension": 0,
+        "heart_disease": 0,
+        "smoking_history": "never",
+        "bmi": 24.0,
+        "HbA1c_level": 5.0,
+        "blood_glucose_level": 100
+      },
+      "score": 0.0023381766773956343,
+      "prediction": 0
+    },
+    {
+      "input": {
+        "gender": "Male",
+        "age": 65,
+        "hypertension": 1,
+        "heart_disease": 1,
+        "smoking_history": "current",
+        "bmi": 36.0,
+        "HbA1c_level": 9.0,
+        "blood_glucose_level": 300
+      },
+      "score": 0.9909254355400695,
+      "prediction": 1
+    },
+    {
+      "input": {
+        "gender": "Other",
+        "age": 31,
+        "hypertension": 0,
+        "heart_disease": 1,
+        "smoking_history": "No Info",
+        "bmi": 22.5,
+        "HbA1c_level": 5.8,
+        "blood_glucose_level": 145
+      },
+      "score": 0.15428250577047323,
+      "prediction": 0
+    },
+    {
+      "input": {
+        "gender": "Female",
+        "age": 52,
+        "hypertension": 1,
+        "heart_disease": 0,
+        "smoking_history": "former",
+        "bmi": 29.0,
+        "HbA1c_level": 6.5,
+        "blood_glucose_level": 180
+      },
+      "score": 0.2727918288523533,
+      "prediction": 0
+    },
+    {
+      "input": {
+        "gender": "Male",
+        "age": 57,
+        "hypertension": 0,
+        "heart_disease": 0,
+        "smoking_history": "ever",
+        "bmi": 31.0,
+        "HbA1c_level": 6.1,
+        "blood_glucose_level": 155
+      },
+      "score": 0.26081184382171807,
+      "prediction": 0
+    },
+    {
+      "input": {
+        "gender": "Female",
+        "age": 47,
+        "hypertension": 0,
+        "heart_disease": 0,
+        "smoking_history": "not current",
+        "bmi": 26.0,
+        "HbA1c_level": 6.0,
+        "blood_glucose_level": 140
+      },
+      "score": 0.07398434631752726,
+      "prediction": 0
+    }
+  ]
+}

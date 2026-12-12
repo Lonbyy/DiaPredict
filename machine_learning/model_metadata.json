@@ -1,0 +1,60 @@
+{
+    "project": "DiaPredict",
+    "version": "1.0.0",
+    "model": "RF tuned",
+    "threshold": 0.55,
+    "input_features": [
+        "gender",
+        "age",
+        "hypertension",
+        "heart_disease",
+        "smoking_history",
+        "bmi",
+        "HbA1c_level",
+        "blood_glucose_level"
+    ],
+    "selected_features": [
+        "HbA1c_level",
+        "blood_glucose_level",
+        "age",
+        "bmi",
+        "hypertension",
+        "heart_disease",
+        "smoking_history",
+        "gender"
+    ],
+    "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": {
+            "0": 1,
+            "1": 2
+        },
+        "criterion": "entropy",
+        "max_depth": 15,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 8,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": -1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "classes": [
+        0,
+        1
+    ],
+    "export_date": "2026-12-12T06:28:00.783146+00:00",
+    "python_version": "3.13.18",
+    "sklearn_version": "1.6.1",
+    "pandas_version": "2.2.3",
+    "numpy_version": "2.4.6",
+    "cloudpickle_version": "3.1.3"
+}

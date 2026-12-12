@@ -1,0 +1,56 @@
+{
+  "total_cleaned": 96146,
+  "source": "Cleaned original dataset after deduplication",
+  "categories": {
+    "gender": {
+      "counts": {
+        "Female": 56161,
+        "Male": 39967,
+        "Other": 18
+      },
+      "percentages": {
+        "Female": 58.412206436045174,
+        "Male": 41.56907203627816,
+        "Other": 0.018721527676658415
+      }
+    },
+    "smoking_history": {
+      "counts": {
+        "never": 34398,
+        "No Info": 32887,
+        "former": 9299,
+        "current": 9197,
+        "not current": 6367,
+        "ever": 3998
+      },
+      "percentages": {
+        "never": 35.77683939009423,
+        "No Info": 34.205271150125846,
+        "former": 9.671749214735922,
+        "current": 9.565660557901525,
+        "not current": 6.622220373182451,
+        "ever": 4.158259313960019
+      }
+    },
+    "hypertension": {
+      "counts": {
+        "0": 88685,
+        "1": 7461
+      },
+      "percentages": {
+        "0": 92.23992677802508,
+        "1": 7.7600732219749124
+      }
+    },
+    "heart_disease": {
+      "counts": {
+        "0": 92223,
+        "1": 3923
+      },
+      "percentages": {
+        "0": 95.9197470513594,
+        "1": 4.080252948640609
+      }
+    }
+  }
+}

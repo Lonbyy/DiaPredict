@@ -1,0 +1,8 @@
+# Pertahankan byte manifest dan artefak saat checkout di Windows maupun Linux.
+docs/artifacts.csv -text
+data/** -text
+machine_learning/** -text
+machine_learning/diabetes_model.pkl binary
+assets/**/*.woff2 binary
+
+docs/artifacts.csv text eol=lf

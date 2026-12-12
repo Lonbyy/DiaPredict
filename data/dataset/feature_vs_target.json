@@ -1,0 +1,120 @@
+{
+  "source": "Cleaned original dataset after deduplication",
+  "target": "diabetes",
+  "numerical": {
+    "0": {
+      "age": {
+        "count": 87664,
+        "mean": 39.943229147654684,
+        "median": 40.0,
+        "std": 22.228280539017405
+      },
+      "bmi": {
+        "count": 87664,
+        "mean": 26.869002555210802,
+        "median": 27.32,
+        "std": 6.509884103636972
+      },
+      "HbA1c_level": {
+        "count": 87664,
+        "mean": 5.396936028472349,
+        "median": 5.8,
+        "std": 0.9708327316737951
+      },
+      "blood_glucose_level": {
+        "count": 87664,
+        "mean": 132.81848877532397,
+        "median": 140.0,
+        "std": 34.24138228433009
+      }
+    },
+    "1": {
+      "age": {
+        "count": 8482,
+        "mean": 60.92596085828814,
+        "median": 62.0,
+        "std": 14.545301458931407
+      },
+      "bmi": {
+        "count": 8482,
+        "mean": 31.997755246404147,
+        "median": 29.985,
+        "std": 7.563494010911437
+      },
+      "HbA1c_level": {
+        "count": 8482,
+        "mean": 6.9348266918179675,
+        "median": 6.6,
+        "std": 1.0764620063133166
+      },
+      "blood_glucose_level": {
+        "count": 8482,
+        "mean": 194.0261730723886,
+        "median": 160.0,
+        "std": 58.630046859225786
+      }
+    }
+  },
+  "categorical_positive_rate": {
+    "gender": {
+      "Female": {
+        "count": 56161,
+        "positive_rate": 0.07918306297964779
+      },
+      "Male": {
+        "count": 39967,
+        "positive_rate": 0.10095829058973653
+      },
+      "Other": {
+        "count": 18,
+        "positive_rate": 0.0
+      }
+    },
+    "smoking_history": {
+      "No Info": {
+        "count": 32887,
+        "positive_rate": 0.04393833429622647
+      },
+      "current": {
+        "count": 9197,
+        "positive_rate": 0.10307709035555072
+      },
+      "ever": {
+        "count": 3998,
+        "positive_rate": 0.11805902951475739
+      },
+      "former": {
+        "count": 9299,
+        "positive_rate": 0.17098612754059575
+      },
+      "never": {
+        "count": 34398,
+        "positive_rate": 0.0970114541543113
+      },
+      "not current": {
+        "count": 6367,
+        "positive_rate": 0.10837128946128476
+      }
+    },
+    "hypertension": {
+      "0": {
+        "count": 88685,
+        "positive_rate": 0.0721204262276597
+      },
+      "1": {
+        "count": 7461,
+        "positive_rate": 0.27958718670419513
+      }
+    },
+    "heart_disease": {
+      "0": {
+        "count": 92223,
+        "positive_rate": 0.07823427995185583
+      },
+      "1": {
+        "count": 3923,
+        "positive_rate": 0.32296711700229414
+      }
+    }
+  }
+}

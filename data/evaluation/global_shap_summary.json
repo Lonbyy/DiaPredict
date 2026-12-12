@@ -1,0 +1,47 @@
+{
+  "model": "Random Forest Tuned",
+  "model_version": "1.0.0",
+  "class_explained": 1,
+  "output_space": "raw",
+  "method": "TreeExplainer",
+  "feature_perturbation": "tree_path_dependent",
+  "aggregation": "signed one-hot sum, then mean absolute SHAP",
+  "sample_size": 1000,
+  "random_state": 42,
+  "sampling": "stratified X_test",
+  "source": "Original holdout test set",
+  "features": [
+    {
+      "feature": "HbA1c_level",
+      "mean_absolute_shap": 0.07289063630244533
+    },
+    {
+      "feature": "blood_glucose_level",
+      "mean_absolute_shap": 0.05798134942665935
+    },
+    {
+      "feature": "age",
+      "mean_absolute_shap": 0.04393642437803793
+    },
+    {
+      "feature": "bmi",
+      "mean_absolute_shap": 0.025391379212878634
+    },
+    {
+      "feature": "hypertension",
+      "mean_absolute_shap": 0.01603454275349891
+    },
+    {
+      "feature": "heart_disease",
+      "mean_absolute_shap": 0.010048531916029339
+    },
+    {
+      "feature": "smoking_history",
+      "mean_absolute_shap": 0.009581142400734663
+    },
+    {
+      "feature": "gender",
+      "mean_absolute_shap": 0.005820523963793671
+    }
+  ]
+}
