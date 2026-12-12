@@ -18,5 +18,5 @@ python-dotenv>=1,<2
 
 # Streamlit Community Cloud UI & Report Export
 streamlit>=1.42,<2
-openpyxl>=3.1,<4
+openpyxl>=3.1.5
 fpdf2>=2.8,<3
