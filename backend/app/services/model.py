@@ -17,7 +17,7 @@ from app.services.artifacts import ROOT, ML, DATA
 
 MANIFEST = ROOT / "docs/artifacts.csv"
 # Anchor the Phase 01 inventory independently of files on disk.
-MANIFEST_HASH = "4613b76c8b472c07d199e6d5b330f335dd0412cee45c5ac485d2fa2fa1a6ff17"
+MANIFEST_HASH = "3a662b6a6fead7948592d496f079a73f011afae4e105eef32bf5434be496ab7c"
 FILES = (ML / "diabetes_model.pkl", ML / "model_metadata.json",
          ML / "requirements_ml.txt", DATA / "dataset/descriptive_statistics.csv")
 NOTICE = ("Prototipe akademik, bukan diagnosis medis. Skor model bukan probabilitas "
